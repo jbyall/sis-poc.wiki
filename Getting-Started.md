@@ -50,6 +50,8 @@ Example:
     - URL format: http://localhost:#####/[controller]/[action]?[parm=value]
     - Sample URL: http://localhost:57815/Items/HandoutIndex?message=success >> routes to ItemsController.HandoutIndex and provides the message parameter
 
+## Connection String Example
+`<add name="ExampleDbContext" connectionString="Data Source=Example.Server.domain.com;Initial Catalog=SampleDbName;uid=sampleuser;password=password;" providerName="System.Data.SqlClient">`
 
 ## Learning Resources
 1. Comprehensive MVC tutorial with EntityFramework
