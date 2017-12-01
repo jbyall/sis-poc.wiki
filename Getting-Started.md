@@ -51,7 +51,33 @@ Example:
     - Sample URL: http://localhost:57815/Items/HandoutIndex?message=success >> routes to ItemsController.HandoutIndex and provides the message parameter
 
 ## Connection String Example
-`<add name="ExampleDbContext" connectionString="Data Source=Example.Server.domain.com;Initial Catalog=SampleDbName;uid=sampleuser;password=password;" providerName="System.Data.SqlClient">`
+```
+<add name="ExampleDbContext" connectionString="Data Source=Example.Server.domain.com;Initial Catalog=SampleDbName;uid=sampleuser;password=password;" providerName="System.Data.SqlClient">
+```
+
+## Create DB User Scripts in SSMS
+Create login via: {server name} >> Security >> Logins (right-click) >> New Login...
+
+```
+CREATE LOGIN sampleuser
+    WITH PASSWORD = 'password'
+GO
+```
+
+Create user via: {server name} >> {db  name} >> Security >> Users (right-click) >> New User...
+```
+CREATE USER sampleuser
+    FOR LOGIN sampleuser
+GO
+```
+
+Add user to the database owner role
+```
+EXEC sp_addrolemember N'db_datareader', N'sampleuser'
+EXEC sp_addrolemember N'db_datawriter', N'sampleuser'
+EXEC sp_addrolemember N'db_ddladmin', N'sampleuser'
+GO
+```
 
 ## Learning Resources
 1. Comprehensive MVC tutorial with EntityFramework
