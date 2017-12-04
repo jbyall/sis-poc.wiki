@@ -52,7 +52,7 @@ Example:
 
 ## Connection String Example
 ```
-<add name="ExampleDbContext" connectionString="Data Source=Example.Server.domain.com;Initial Catalog=SampleDbName;uid=sampleuser;password=password;" providerName="System.Data.SqlClient">
+<add name="ExampleDbContext" connectionString="Data Source=Example.Server.domain.com;Initial Catalog=SampleDbName;uid=sampleuser;password=password;" providerName="System.Data.SqlClient"/>
 ```
 
 ## Create DB User Scripts in SSMS
