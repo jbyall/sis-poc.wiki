@@ -11,3 +11,6 @@ The .zip file also includes a proposed graphic for the menu page.  The file is n
 Item Number, Department, Location, SupplierID and Item Units play a role as lookup fields. They have their own tables. Any time these fields appear in a form, they should be formatted as combo boxes (i.e. drop-down fields). If these encoded fields have descriptions, they should be displayed in the drop-down list and, optionally, displayed in a read-only field in a form right next to the code.
 
 I do not want just anyone to be able to see the information in this DB.  Therefore, including a login module is a requirement.  Ideally, though, I'd like the app to log the user in via the certificate on the user's Smart Card.  Have you written such a module?  There seems to be plenty of information on the web about how to do this.  Obviously, the DB would have to include a table of valid users to compare to the user identity info read from the Smart Card certificate.  I believe that the existing app also has info about each user's role (aka level of access) in the table, but I have to check this.
+
+## Additional requirements
+Please see the [completed issues](https://github.com/jbyall/sis-poc/issues?q=is%3Aissue+is%3Aclosed) for more documentation on requirements/specs that were added or changed during the development process.
