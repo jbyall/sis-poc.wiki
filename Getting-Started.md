@@ -87,4 +87,6 @@ GO
     - https://app.pluralsight.com/library/courses/entity-framework-6-getting-started
 	
 
-
+## Publish from Visual Studio 2015
+1. Follow the steps provided on [this tutorial](http://www.c-sharpcorner.com/UploadFile/francissvk/how-to-publish-Asp-Net-web-application-using-visual-studio-2/).
+2. Copy all contents of the target directory to the IIS server directory
